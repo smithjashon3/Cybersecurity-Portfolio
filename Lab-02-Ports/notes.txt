@@ -1,0 +1,19 @@
+Lab 02 - Ports
+
+Date: June 22, 2026
+
+Commands Used:
+- nmap 10.0.2.15
+
+Results:
+- Host is up
+- 1000 filtered TCP ports
+- No open ports detected
+
+Lessons Learned:
+- Ports can be open, closed, or filtered
+- Nmap scans ports and services
+- Port 22 = SSH
+- Port 80 = HTTP
+- Port 443 = HTTPS
+- Filtered means Nmap received no response

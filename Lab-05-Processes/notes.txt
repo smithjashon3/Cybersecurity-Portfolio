@@ -1,0 +1,28 @@
+Lab 05 - Processes and System Monitoring
+
+Date: June 22, 2026
+
+Commands Used:
+ps aux | head
+top
+top -b -n 1 | head -20
+
+What I Learned:
+
+* A process is a running program
+* Linux assigns a Process ID (PID) to each process
+* ps displays running processes
+* top provides real-time system monitoring
+* CPU and memory usage can be monitored from the terminal
+
+Files Created:
+
+* processes.txt
+* top-output.txt
+
+Why This Matters:
+
+* Cybersecurity analysts investigate suspicious processes
+* System administrators monitor system performance
+* Malware often appears as a running process
+* Process monitoring is a fundamental Linux skill

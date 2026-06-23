@@ -1,0 +1,30 @@
+Lab 04 - Users and Groups
+
+Date: June 22, 2026
+
+Commands Used:
+whoami
+id
+cat /etc/passwd | head
+
+What I Learned:
+
+* Linux systems use user accounts
+* Every user has a User ID (UID)
+* Every user belongs to one or more groups
+* Permissions are assigned based on users and groups
+* The whoami command shows the current user
+* The id command displays user and group information
+* /etc/passwd contains information about system users
+
+Files Created:
+
+* whoami.txt
+* id.txt
+* passwd-sample.txt
+
+Why This Matters:
+
+* User accounts control access to systems
+* Groups simplify permission management
+* Understanding users and groups is essential for Linux administration and cybersecurity

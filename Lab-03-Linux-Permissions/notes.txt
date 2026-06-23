@@ -1,0 +1,121 @@
+Lab 03 - Linux Permissions
+
+Date: June 22, 2026
+
+Commands Used:
+touch permissions.txt
+ls -l
+chmod 700 permissions.txt
+
+What I Learned:
+
+* Linux files have permissions
+* r = read
+* w = write
+* x = execute
+* 700 gives full access to the owner only
+* The file owner was kali
+* Permissions control who can access and modify files
+* Permissions are important for security and system administration
+
+Results:
+
+* Created permissions.txt
+* Viewed file permissions using ls -l
+* Changed permissions.txt from rw-rw-r-- to rwx------
+* Verified the change using ls -l
+
+Permission Examples:
+700 = rwx------
+
+* Owner: Read, Write, Execute
+* Group: No permissions
+* Others: No permissions
+
+755 = rwxr-xr-x
+
+* Owner: Read, Write, Execute
+* Group: Read, Execute
+* Others: Read, Execute
+
+644 = rw-r--r--
+
+* Owner: Read, Write
+* Group: Read
+* Others: Read
+
+Key Concepts:
+
+* Owner: The user who owns the file
+* Group: Users belonging to the file's group
+* Others: Everyone else on the system
+* chmod: Command used to change permissions
+* ls -l: Command used to view permissions and ownership
+
+Why This Matters:
+
+* Permissions help protect sensitive files
+* Administrators use permissions to control access
+* Misconfigured permissions can create security risks
+* Understanding permissions is a core Linux and cybersecurity skill
+Lab 03 - Linux Permissions
+
+Date: June 22, 2026
+
+Commands Used:
+touch permissions.txt
+ls -l
+chmod 700 permissions.txt
+
+What I Learned:
+
+* Linux files have permissions
+* r = read
+* w = write
+* x = execute
+* 700 gives full access to the owner only
+* The file owner was kali
+* Permissions control who can access and modify files
+* Permissions are important for security and system administration
+
+Results:
+
+* Created permissions.txt
+* Viewed file permissions using ls -l
+* Changed permissions.txt from rw-rw-r-- to rwx------
+* Verified the change using ls -l
+
+Permission Examples:
+700 = rwx------
+
+* Owner: Read, Write, Execute
+* Group: No permissions
+* Others: No permissions
+
+755 = rwxr-xr-x
+
+* Owner: Read, Write, Execute
+* Group: Read, Execute
+* Others: Read, Execute
+
+644 = rw-r--r--
+
+* Owner: Read, Write
+* Group: Read
+* Others: Read
+
+Key Concepts:
+
+* Owner: The user who owns the file
+* Group: Users belonging to the file's group
+* Others: Everyone else on the system
+* chmod: Command used to change permissions
+* ls -l: Command used to view permissions and ownership
+
+Why This Matters:
+
+* Permissions help protect sensitive files
+* Administrators use permissions to control access
+* Misconfigured permissions can create security risks
+* Understanding permissions is a core Linux and cybersecurity skill
+

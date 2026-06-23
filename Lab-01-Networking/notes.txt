@@ -1,0 +1,19 @@
+Lab 01 - Networking Basics
+
+Date: June 22, 2026
+
+Commands Used:
+- ip a
+- ping -c 4 google.com
+- nmap 10.0.2.15
+
+Results:
+- IP Address: 10.0.2.15
+- Internet connectivity confirmed
+- Nmap found 1000 filtered ports
+
+Lessons Learned:
+- Private IP addresses
+- Ping testing
+- DNS resolution
+- Port scanning

@@ -1,0 +1,45 @@
+TryHackMe - Linux Fundamentals Part 1
+
+Date Completed: June 2026
+
+Platform:
+TryHackMe
+
+Topics Covered:
+
+* Linux terminal navigation
+* pwd
+* ls
+* cd
+* mkdir
+* touch
+* File system structure
+* Basic Linux commands
+
+Skills Practiced:
+
+* Navigating directories
+* Creating files and folders
+* Viewing file contents
+* Understanding Linux file paths
+
+Key Commands Learned:
+pwd
+ls
+cd
+mkdir
+touch
+cat
+
+What I Learned:
+
+* Linux uses a hierarchical file system
+* The terminal is a powerful way to manage files
+* Commands can be combined to perform tasks efficiently
+* Understanding Linux is important for cybersecurity careers
+
+Why This Matters:
+
+* Most cybersecurity tools run on Linux
+* Security analysts frequently use the command line
+* Linux skills are required for many IT and cybersecurity roles
